@@ -35,9 +35,18 @@ DigitalLogicSimulator/
 │   ├── NORGateIC.cpp
 │   ├── XNORGateIC.cpp
 │   └── Wire.cpp
-├── test/
+├── tests/
 │   ├── test_input.txt
-│   └── expected_output.txt
+│   ├── expected_output.txt
+│   ├── ICWireTest.cpp
+│   ├── ANDGateICTest.cpp
+│   ├── ORGateICTest.cpp
+│   ├── NOTGateICTest.cpp
+│   ├── XORGateICTest.cpp
+│   ├── NANDGateICTest.cpp
+│   ├── NORateICTest.cpp
+│   ├── XNORGateICTest.cpp
+│   └── test_main.cpp
 ├── .github/workflows
 │   └── build.yml
 ├── main.cpp
